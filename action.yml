@@ -48,7 +48,7 @@ runs:
       shell: bash
     - name: Update checking results
       if: github.ref != 'refs/heads/master'
-      uses: marocchino/sticky-pull-request-comment@v2
+      uses: marocchino/sticky-pull-request-comment@v3
       with:
         header: Runtime checks of ${{ inputs.chain }}
         hide_and_recreate: true
